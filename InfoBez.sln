@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InfoBez", "InfoBez\InfoBez.csproj", "{4E6CE170-3126-4B99-A886-80FF94E7C359}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenerateBigPrimes", "GenerateBigPrimes\GenerateBigPrimes.csproj", "{F29CE571-3081-4335-BC88-515A8FA73076}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E6CE170-3126-4B99-A886-80FF94E7C359}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E6CE170-3126-4B99-A886-80FF94E7C359}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E6CE170-3126-4B99-A886-80FF94E7C359}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E6CE170-3126-4B99-A886-80FF94E7C359}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F29CE571-3081-4335-BC88-515A8FA73076}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F29CE571-3081-4335-BC88-515A8FA73076}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F29CE571-3081-4335-BC88-515A8FA73076}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F29CE571-3081-4335-BC88-515A8FA73076}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D0B3A2C2-5197-4BA5-94C8-F34C4CB89109}
+	EndGlobalSection
+EndGlobal
